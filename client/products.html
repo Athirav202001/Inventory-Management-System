@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header-nav">
+        <h1>Product List</h1>
+        <div>
+            <a href="/client/report.html" class="nav-link btn-secondary">View Stock Report</a>
+            <a href="/client/index.html" class="nav-link">Create New Product</a>
+            <button id="logoutBtn" class="nav-link btn-danger">Logout</button>
+        </div>
+    </div>
+
+    <div id="productListContainer">
+        <p>Loading products...</p>
+    </div>
+
+    <div id="paginationContainer"></div>
+</div>
+<div id="notification"></div>
+
+<!-- Stock Management Modal -->
+<div id="stockModal" class="modal">
+    <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h2 id="modalTitle">Manage Stock</h2>
+        <form id="stockForm">
+            <div class="form-group">
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" name="quantity" step="any" min="0" required>
+            </div>
+            <input type="hidden" id="subVariantId" name="subVariantId">
+            <input type="hidden" id="actionType" name="actionType">
+            <div class="form-actions">
+                <button type="submit" id="confirmStockAction">Confirm</button>
+            </div>
+        </form>
+    </div>
+</div>
+ 
+<script src="products.js"></script>
+
+</body>
+</html>

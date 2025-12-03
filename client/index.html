@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header-nav">
+        <h1>Create Product</h1>
+        <a href="/client/products.html" class="nav-link">View Products</a>
+        <button id="logoutBtn" class="nav-link btn-danger">Logout</button>
+    </div>
+    <form id="productForm">
+        <!-- Product Details -->
+        <div class="form-group">
+            <label for="product_code">Product Code</label>
+            <input type="text" id="product_code" name="product_code" required>
+        </div>
+        <div class="form-group">
+            <label for="product_name">Product Name</label>
+            <input type="text" id="product_name" name="product_name" required>
+        </div>
+        <div class="form-group">
+            <label for="product_image">Product Image URL</label>
+            <input type="text" id="product_image" name="product_image">
+        </div>
+        <div class="form-group">
+            <label for="hsn_code">HSN Code</label>
+            <input type="text" id="hsn_code" name="hsn_code">
+        </div>
+
+        <!-- Variants -->
+        <h2>Variants</h2>
+        <div id="variantsContainer"></div>
+        <button type="button" id="addVariantBtn">Add Variant</button>
+
+        <!-- Sub-Variants -->
+        <h2 style="margin-top: 2rem;">Sub-Variants (SKUs)</h2>
+        <div id="subVariantsTableContainer" data-subvariants-container>
+            <p>Add variants and options to generate sub-variants.</p>
+        </div>
+
+        <!-- Submission -->
+        <div style="margin-top: 2rem;">
+            <button type="submit">Create Product</button>
+        </div>
+    </form>
+</div>
+
+<div id="notification"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

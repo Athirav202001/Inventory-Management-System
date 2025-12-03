@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="/client/style.css">
+    <style>
+        /* Additional styles for centering, similar to login page */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f0f2f5;
+        }
+        .container {
+            max-width: 400px;
+        }
+        .login-link {
+            text-align: center;
+            margin-top: 1em;
+        }
+        .error-text {
+            color: #dc3545;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Register</h1>
+        <form id="registerForm">
+            <div id="message" class="error-text" style="display: none;"></div>
+            <div class="form-group"><label for="username">Username</label><input type="text" id="username" required></div>
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" required></div>
+            <div class="form-group"><label for="password">Password</label><input type="password" id="password" required></div>
+            <button type="submit">Register</button>
+        </form>
+        <div class="login-link">
+            Already have an account? <a href="login.html">Login</a>
+        </div>
+    </div>
+
+    <!-- Global notification element from style.css -->
+    <div id="notification"></div>
+
+    <script src="register.js"></script>
+</body>
+</html>

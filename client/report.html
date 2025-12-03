@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header-nav">
+        <h1>Stock Report</h1>
+        <a href="/client/products.html" class="nav-link">Back to Products</a>
+        <button id="logoutBtn" class="nav-link btn-danger">Logout</button>
+    </div>
+
+    <div class="report-filters">
+        <div class="form-group">
+            <label for="startDate">Start Date</label>
+            <input type="date" id="startDate">
+        </div>
+        <div class="form-group">
+            <label for="endDate">End Date</label>
+            <input type="date" id="endDate">
+        </div>
+        <button id="generateReportBtn">Generate Report</button>
+    </div>
+
+    <div id="reportSummaryContainer"></div>
+    <div id="reportTableContainer"><p>Select a date range and generate a report.</p></div>
+</div>
+
+<script src="report.js"></script>
+
+</body>
+</html>
